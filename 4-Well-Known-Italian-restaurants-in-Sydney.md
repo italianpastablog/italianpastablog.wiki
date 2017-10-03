@@ -2,7 +2,7 @@ You are wondering what is the best Italian restaurants Sydney has, and the most 
 
 So the article will talk mainly about some of the Italian restaurants that provide for hungry tourists and citizens that want to eat Italian food. And also we are going to mention their addresses, some food recipes in their menus and services that they offer to customers.<br/><br/>
 
-<b>Criniti's<b/><br/>
+<b>Criniti's</b><br/>
 •	Address: 2/6 Cowper Wharf Road, Woolloomooloo Wharf, Woolloomooloo 2011.<br/>
 •	Services: it provides luxurious services and also some basic services like wheelchair accessible,  takeaways, breakfast and full bar available, waterfront and outdoor seating, also there is WiFi, vegan and gluten-free options, and the final thing is that it is kid and vegetarian-friendly.<br/>
 •	Food: most of their food is totally delicious like the pizza: marinara and pistachio, also the pasta:  spaghetti, risotto, and lasagna, also some dishes like rib-eye steak and grilled Atlantic salmon.<br/>
